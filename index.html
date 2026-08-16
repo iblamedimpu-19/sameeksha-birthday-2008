@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Happy Birthday Sameeksha 💗</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#fff1f7;color:#5d2945;text-align:center;overflow-x:hidden}
+section{min-height:100vh;padding:60px 20px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.hero{background:linear-gradient(135deg,#ffd6e8,#fff5fb)}
+h1{font-size:clamp(42px,12vw,78px);margin:10px 0;color:#e84f91}
+h2{font-size:34px;color:#d94382}.subtitle{font-size:20px;max-width:650px;line-height:1.6}
+button{border:0;border-radius:30px;padding:15px 25px;background:#ed5a98;color:white;font-size:17px;margin:10px;box-shadow:0 8px 20px #e85b9844}
+button:active{transform:scale(.96)}
+.card{background:#ffffffc9;max-width:700px;padding:28px;border-radius:28px;box-shadow:0 10px 35px #bd547522;line-height:1.8;font-size:18px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:700px;width:100%}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:20px;box-shadow:0 6px 18px #0002}
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:700px}
+.reason{background:white;padding:22px;border-radius:22px;font-size:18px}
+#surprise{display:none}.cake{font-size:90px;animation:bounce 1.3s infinite alternate}
+@keyframes bounce{to{transform:translateY(-12px)}} .heart{position:fixed;bottom:-30px;animation:float 5s linear forwards;pointer-events:none}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.small{opacity:.7;font-size:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="cake">🎂</div>
+<p>✨ A little website made with lots of love ✨</p>
+<h1>Happy Birthday<br>Sameeksha! 💗</h1>
+<p class="subtitle">19 September 2008 → forever young, forever chaotic, forever my girl bestie. 🥹🎀</p>
+<button onclick="startSurprise()">Open Your Surprise 💌</button>
+<p class="small">Made by Harsh ♡</p>
+</section>
+
+<section>
+<h2>Dear Sameeksha 🌷</h2>
+<div class="card">
+Happy Birthday to one of the most special people in my life. 💗<br><br>
+Thank you for all the laughs, stupid conversations, random moments,
+and memories that somehow become my favourite memories. 😂🥹<br><br>
+You deserve all the happiness, love and beautiful things in the world.
+Never forget how amazing you are. And yes... you're stuck with me. 😭😂
+</div>
+</section>
+
+<section>
+<h2>Our little memories 📸</h2>
+<p>10 pictures = 10 reasons to smile. 💕</p>
+<div class="gallery">
+<img src="photos/photo1.jpg"><img src="photos/photo2.jpg">
+<img src="photos/photo3.jpg"><img src="photos/photo4.jpg">
+<img src="photos/photo5.jpg"><img src="photos/photo6.jpg">
+<img src="photos/photo7.jpg"><img src="photos/photo8.jpg">
+<img src="photos/photo9.jpg"><img src="photos/photo10.jpg">
+</div>
+</section>
+
+<section>
+<h2>Why you're my favourite person 🫶</h2>
+<div class="reasons">
+<div class="reason">😂 You make even boring days fun.</div>
+<div class="reason">🥹 You understand the things I don't say.</div>
+<div class="reason">🎀 You're wonderfully weird.</div>
+<div class="reason">💗 You make memories unforgettable.</div>
+<div class="reason">🌷 You deserve the absolute best.</div>
+<div class="reason">🤝 And honestly... you're irreplaceable.</div>
+</div>
+</section>
+
+<section id="surprise">
+<h2>One last thing... 👀</h2>
+<div class="card">
+<h2>🎁 Surprise!</h2>
+<p>
+Sameeksha, I hope this new year of your life gives you countless reasons
+to smile, amazing memories, and everything you've wished for. 💗
+</p>
+<p><b>Happy Birthday, bestie! 🥹🎀</b></p>
+<p>— Harsh ♡</p>
+</div>
+</section>
+
+<audio id="music" loop>
+<source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function startSurprise(){
+ document.getElementById("surprise").style.display="flex";
+ document.getElementById("surprise").scrollIntoView({behavior:"smooth"});
+ document.getElementById("music").play().catch(()=>{});
+ for(let i=0;i<35;i++){
+   setTimeout(()=>{
+    const h=document.createElement("div"); h.className="heart";
+    h.textContent=["💗","💕","💖","🎀","✨"][Math.floor(Math.random()*5)];
+    h.style.left=Math.random()*100+"vw";
+    h.style.fontSize=(18+Math.random()*25)+"px";
+    h.style.animationDuration=(3+Math.random()*3)+"s";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+   },i*80);
+ }
+}
+</script>
+</body>
+</html>
